@@ -18,7 +18,7 @@ permalink: /en/odin_series/odin1lite/
 
 ## Documentation Sections
 
-- [Odin1 Lite User Manual](./Cover.html)
+- [Odin1 Lite Online Documentation Guide](./Cover.html)
 - [1. Product Overview](./1.%20Product%20Overview_.html)
 - [2. Hardware Description](./2.%20HW%20Description_.html)
 - [3. Installation Guide](./3.%20Installation%20Guide_.html)

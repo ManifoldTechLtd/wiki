@@ -1,17 +1,13 @@
 ---
 layout: default
-title: Odin1 Lite 用户手册
+title: Odin1 Lite 在线文档导览
 parent: Odin1Lite
 nav_order: 1
 ---
 
-# Odin1 Lite 用户手册
+# Odin1 Lite 在线文档导览
 
-**文档版本：V1.1.1**　·　**发布日期：2026-11-06**
-
-📄 [下载中文 PDF：Odin1 Lite 用户手册 V1.1.1](assets/pdf/Odin1Lite用户手册_V1.1.1.pdf)
-
-📄 [Download English PDF: Odin1 Lite User Manual V1.1.1](assets/pdf/Odin1Lite_User_Manual_V1.1.1.pdf)
+> Odin1 Lite 文档统一通过 Wiki 持续更新，不再提供离线用户手册或快速启动 PDF。请使用本页目录或左侧导航查阅在线文档。
 
 欢迎使用 MindPalace **Odin1 Lite** 官方 Wiki。本文档覆盖产品硬件、安装部署、数据接口、算法使用、固件升级与常见问题等完整内容。
 

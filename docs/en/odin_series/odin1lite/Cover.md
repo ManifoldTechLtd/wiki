@@ -1,17 +1,13 @@
 ---
 layout: default
-title: Odin1 Lite User Manual
+title: Odin1 Lite Online Documentation Guide
 nav_exclude: true
 search_exclude: true
 ---
 
-# Odin1 Lite User Manual
+# Odin1 Lite Online Documentation Guide
 
-**Document Version: V1.1.1** · **Release Date: 2026-11-06**
-
-📄 [Download Chinese PDF: Odin1 Lite User Manual V1.1.1]({{ '/odin_series/odin1lite/assets/pdf/Odin1Lite用户手册_V1.1.1.pdf' | relative_url }})
-
-📄 [Download English PDF: Odin1 Lite User Manual V1.1.1]({{ '/odin_series/odin1lite/assets/pdf/Odin1Lite_User_Manual_V1.1.1.pdf' | relative_url }})
+> Odin1 Lite documentation is continuously maintained on the Wiki. Offline user manuals and quick start PDFs are no longer provided. Use the contents below or the sidebar to browse the online documentation.
 
 Welcome to the official MindPalace **Odin1 Lite** Wiki. This documentation covers the complete product content including hardware, installation and deployment, data interfaces, algorithm usage, firmware upgrade and frequently asked questions.
 
