@@ -13,9 +13,10 @@ aux_links:
 
 baseurl: "/wiki"
 
-# O1Lite 文档统一使用在线 Wiki，离线 PDF 仅保留在源目录中。
+# O1Lite 完整版用户手册不再发布，快速启动 PDF 保留下载。
 exclude:
-  - odin_series/odin1lite/assets/pdf
+  - odin_series/odin1lite/assets/pdf/Odin1Lite用户手册_V1.1.1.pdf
+  - odin_series/odin1lite/assets/pdf/Odin1Lite_User_Manual_V1.1.1.pdf
 
 plugins:
   - jekyll-remote-theme
