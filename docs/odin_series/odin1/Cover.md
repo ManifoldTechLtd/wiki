@@ -13,10 +13,6 @@ v2.0
 
 * Odin ros驱动获取链接
   - Odin ROS Driver： [Odin\_ros\_driver](https://github.com/manifoldsdk/odin_ros_driver)
-* Odin开源导航算法获取链接
-  - Odin Navigation Stack： [Odin-Nav-Stack2](https://github.com/ManifoldTechLtd/Odin-Nav-Stack2)
-* MindCloudStudio获取链接
-  - MindCloudStudio:  [MindCloud_Studio](https://version.manifoldtech.cn/download/mcs?lang=zh)
-* Odin1固件获取链接
-  - Odin1 Firmware： [Odin1 固件下载](https://version.manifoldtech.cn/download/o1)
+
+导航算法、MindCloudStudio 与固件下载入口请见[主页]({{ '/' | relative_url }})。
 
