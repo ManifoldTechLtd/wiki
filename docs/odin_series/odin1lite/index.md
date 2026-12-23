@@ -18,7 +18,7 @@ has_toc: false
 
 ## 文档目录
 
-- [Odin1 Lite 用户手册](Cover)
+- [Odin1 Lite 在线文档导览](Cover)
 - [1. 产品概述](1.%20Product%20Overview_)
 - [2. 硬件说明](2.%20HW%20Description_)
 - [3. 安装指南](3.%20Installation%20Guide_)
