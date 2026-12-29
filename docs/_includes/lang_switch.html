@@ -13,6 +13,9 @@
   {%- if is_en -%}
     {%- assign zh_url = u | replace_first: "/en", "" -%}
     {%- if zh_url == "" -%}{%- assign zh_url = "/" -%}{%- endif -%}
+    {%- if zh_url == "/" or zh_url == "/index.html" -%}
+      {%- assign zh_url = zh_url | append: "?lang=zh" -%}
+    {%- endif -%}
     <a href="{{ zh_url | relative_url }}" title="切换到中文" onclick="try{localStorage.setItem('wiki_lang','zh')}catch(e){}">中文</a>
     <span class="sep">|</span>
     <strong>EN</strong>
