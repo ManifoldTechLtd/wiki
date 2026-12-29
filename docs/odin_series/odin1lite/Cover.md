@@ -30,6 +30,7 @@ nav_order: 1
 | 快速启动手册 | [下载中文 PDF：V3.6](assets/pdf/O1Lite快速启动手册-v3.6.pdf) |
 | 驱动仓库（ROS1 / ROS2） | [odin\_ros\_driver2](https://git.manifoldtech.cn/manifoldtech-sdk/odin_ros_driver2)，需官方 GitLab 账号，申请流程见 [7. Odin1 Lite 快速启动（Ubuntu）](7.%20Odin1Lite%20Quick%20start%20for%20ubuntu) |
 | 固件包 | [Odin1 Lite 固件下载](https://version.manifoldtech.cn/download/o1l)，升级步骤见 [8. 固件升级](8.%20Firmware%20Upgrade) |
+| 客户问题反馈登记表 | 前往 [客户问题反馈登记表]({{ '/contact.html' | relative_url }}) 页面提交 |
 
 ---
 

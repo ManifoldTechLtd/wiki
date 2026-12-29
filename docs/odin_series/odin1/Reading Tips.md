@@ -33,6 +33,7 @@ nav_order: 2
   - /src/odin_ros_driver/config/control_command.yaml文件中打开devstatussog: 1  && save_log: 1 ；
   - 运行驱动后查看/src/odin_ros_driver/log/Driver_**文件夹中的csv文件，查看是否有异常数据。
 - **遇到问题并反馈问题**
+  - 通过 [客户问题反馈登记表]({{ '/contact.html' | relative_url }}) 页面提交；
   - 在遇到某些特殊场景无法正常工作时，建议录制/odin1/cloud_raw && /odin1/imu && /odin1/image/compressed三个原始数据的bag包及calib.yaml文件协助分析；
   - 提供详细的环境信息，包括但不限于：操作系统版本、ROS版本、驱动版本、供电信息等；
   - 提供/src/odin_ros_driver/log/Driver_**文件夹。
