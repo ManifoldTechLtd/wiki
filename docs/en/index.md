@@ -53,4 +53,4 @@ If you encounter an issue, submit it on the [Customer Issue Feedback Form]({{ '/
 
 ---
 
-> 🌐 You can switch back to Chinese any time via the **中文 | EN** toggle at the top-right corner.
+> 🌐 You can switch back to Chinese any time via the **中文 \| EN** toggle at the top-right corner.

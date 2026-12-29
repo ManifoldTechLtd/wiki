@@ -7,23 +7,30 @@
   })();
 </script>
 <script>
-  /* 首页默认英文；手动选择优先，产品文档保留原有的浏览器语言判断。 */
+  /* 首页固定英文，不看历史选择，仅 ?lang=zh 显示中文首页；产品文档仍按手动选择、浏览器语言判断。 */
   (function () {
     var BASE = '{{ site.baseurl }}';
     var path = location.pathname;
     if (path !== BASE && path.indexOf(BASE + '/') !== 0) return;
     var isEnPage = path.indexOf(BASE + '/en/') === 0 || path === BASE + '/en';
     if (isEnPage) return;
+    function isHome(p) { return p === BASE || p === BASE + '/' || p === BASE + '/index.html'; }
+    /* 中文页内的首页链接（站点标题、侧栏、正文、搜索结果）补上 ?lang=zh，避免回首页时变成英文。 */
+    function keepZhHome(e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (a && a.origin === location.origin && isHome(a.pathname) && !a.search) a.search = '?lang=zh';
+    }
+    ['click', 'auxclick', 'contextmenu'].forEach(function (t) { document.addEventListener(t, keepZhHome, true); });
     var pref = new URLSearchParams(location.search).get('lang');
+    if (isHome(path)) {
+      if (pref !== 'zh') location.replace(BASE + '/en/' + location.search + location.hash);
+      return;
+    }
     if (pref !== 'zh' && pref !== 'en') {
       try { pref = localStorage.getItem('wiki_lang'); } catch (e) {}
     }
     if (pref === 'zh') return;
     var rest = path.slice(BASE.length);
-    if (rest === '' || rest === '/' || rest === '/index.html') {
-      location.replace(BASE + '/en/' + location.search + location.hash);
-      return;
-    }
     if (pref !== 'en') {
       var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
       if (lang.indexOf('zh') === 0) return;
