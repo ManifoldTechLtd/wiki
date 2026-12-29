@@ -7,7 +7,7 @@ nav_order: 1
 
 # Odin1 Lite 在线文档导览
 
-> Odin1 Lite 文档统一通过 Wiki 持续更新，不再提供离线用户手册或快速启动 PDF。请使用本页目录或左侧导航查阅在线文档。
+> Odin1 Lite 完整产品文档通过 Wiki 持续更新。快速启动手册 PDF 可在下方下载；完整说明请使用本页目录或左侧导航查阅在线文档。
 
 欢迎使用 MindPalace **Odin1 Lite** 官方 Wiki。本文档覆盖产品硬件、安装部署、数据接口、算法使用、固件升级与常见问题等完整内容。
 
@@ -27,8 +27,10 @@ nav_order: 1
 
 | 资源 | 获取方式 |
 |:--|:--|
+| 快速启动手册 | [下载中文 PDF：V3.6](assets/pdf/O1Lite快速启动手册-v3.6.pdf) |
 | 驱动仓库（ROS1 / ROS2） | [odin\_ros\_driver2](https://git.manifoldtech.cn/manifoldtech-sdk/odin_ros_driver2)，需官方 GitLab 账号，申请流程见 [7. Odin1 Lite 快速启动（Ubuntu）](7.%20Odin1Lite%20Quick%20start%20for%20ubuntu) |
 | 固件包 | [Odin1 Lite 固件下载](https://version.manifoldtech.cn/download/o1l)，升级步骤见 [8. 固件升级](8.%20Firmware%20Upgrade) |
+| 客户问题反馈登记表 | 前往 [客户问题反馈登记表]({{ '/contact.html' | relative_url }}) 页面提交 |
 
 ---
 

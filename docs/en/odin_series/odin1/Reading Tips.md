@@ -32,6 +32,7 @@ This documentation is hands-on by design — we recommend reading it while you w
   - In `/src/odin_ros_driver/config/control_command.yaml`, set `devstatussog: 1` and `save_log: 1`.
   - After running the driver, inspect the CSV files inside `/src/odin_ros_driver/log/Driver_**` for any abnormal data.
 - **Reporting an issue**
+  - Submit it on the [Customer Issue Feedback Form]({{ '/en/contact.html' | relative_url }}) page.
   - When you encounter scenarios where the device does not work as expected, please record a bag containing the three raw streams `/odin1/cloud_raw`, `/odin1/imu` and `/odin1/image/compressed`, together with `calib.yaml`, to help us analyze the problem.
   - Please also include detailed environment information: OS version, ROS version, driver version, power-supply details, etc.
   - Attach the `/src/odin_ros_driver/log/Driver_**` folder.

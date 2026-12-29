@@ -47,4 +47,10 @@ This documentation portal provides integration guides, API references, calibrati
 
 ---
 
+## Customer Issue Feedback Form
+
+If you encounter an issue, submit it on the [Customer Issue Feedback Form]({{ '/en/contact.html' | relative_url }}) page.
+
+---
+
 > 🌐 You can switch back to Chinese any time via the **中文 | EN** toggle at the top-right corner.

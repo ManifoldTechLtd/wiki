@@ -43,3 +43,10 @@ This documentation portal provides integration guides, API references, calibrati
 - [Odin1 固件下载](https://version.manifoldtech.cn/download/o1)
 - [Odin1 Lite 固件下载](https://version.manifoldtech.cn/download/o1l)
 
+---
+
+## 客户问题反馈登记表
+
+使用中遇到问题，可前往 [客户问题反馈登记表]({{ '/contact.html' | relative_url }}) 页面提交。
+
+---
